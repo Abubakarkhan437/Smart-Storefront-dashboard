@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Shop</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="shopSign" class="themeblue">
+        <h1 id="signText">Welcome to My shop</h1>
+        <span id="statusBadge" class="statusOpen">OPEN</span>
+    </div>
+
+    <div class="controlPanel">
+        <h2>Storefront Dashboard</h2>
+    </div>
+
+    <div class="controlGroup">
+        <label>Update Banner Text</label>
+        <div class="inputRow">
+            <input type="text" id="nameInput" placeholder="Type a new shop name...">
+            <button id="changeNameBtn">Update Sign</button>
+        </div>
+    </div>
+
+    <!-- toggle status -->
+    <div class="controlGroup">
+        <label>Store status</label>
+        <button id="toggleStatusBtn">Flip Open/closed</button>
+    </div>
+
+    <!-- choose neon theme -->
+
+    <div class="controlGroup">
+        <label>Select Neon colour Theme</label>
+        <div class="themeButtons">
+        <button class="themeBtn btnBlue" id="btnBlue">Neon Blue</button> 
+        <button class="themeBtn btnEmerald" id="btnEmerald">Emerald Green</button>
+        <button class="themeBtn btnPink" id="btnPink">Hot Pink</button>     
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

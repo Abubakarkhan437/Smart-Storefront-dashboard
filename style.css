@@ -1,0 +1,177 @@
+/*  Dark Theme background */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    background-color: #0b0c10; /* Deep black/gray */
+    color: #c5c6c7;
+    margin: 0;
+    padding: 40px 20px;
+}
+
+/* The Main Shop Signboard */
+#shopSign {
+    background-color: #1f2833;
+    padding: 30px 50px;
+    display: inline-block;
+    border-radius: 12px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.5);
+    margin-bottom: 30px;
+    border: 2px solid transparent;
+    transition: all 0.3s ease;
+}
+
+#signText {
+    margin: 0 0 15px 0;
+    font-size: 2.5rem;
+    font-weight: 700;
+    transition: color 0.3s ease;
+}
+
+/*  The Interactive Neon Themes */
+.themeblue {
+    border-color: #4fc3f7 !important;
+    box-shadow: 0px 0px 20px rgba(79, 195, 247, 0.3) !important;
+}
+.themeBlue #signText {
+    color: #4fc3f7; 
+}
+
+.themeEmerald {
+    border-color: #2ecc71 !important;
+    box-shadow: 0px 0px 20px rgba(46, 204, 113, 0.3) !important;
+}
+.themeEmerald #signText {
+    color: #2ecc71;
+}
+
+.themePink {
+    border-color: #ff4081 !important;
+    box-shadow: 0px 0px 20px rgba(255, 64, 129, 0.3) !important;
+}
+.themePink #signText {
+    color: #ff4081; 
+}
+
+/* 4. Glowing Status Badge OPEN/CLOSED */
+#statusBadge {
+    font-size: 0.9rem;
+    font-weight: bold;
+    padding: 6px 16px;
+    border-radius: 50px;
+    letter-spacing: 1.5px;
+    transition: all 0.3s ease;
+}
+
+.statusOpen {
+    background-color: rgba(46, 204, 113, 0.15);
+    color: #2ecc71;
+    border: 1px solid #2ecc71;
+    box-shadow: 0 0 10px rgba(46, 204, 113, 0.2);
+}
+
+.statusClosed {
+    background-color: rgba(231, 76, 60, 0.15);
+    color: #e74c3c;
+    border: 1px solid #e74c3c;
+    box-shadow: 0 0 10px rgba(231, 76, 60, 0.2);
+}
+
+/* The Control Panel Dashboard Card*/
+.controlPanel {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #1f2833;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #45f3ff1a;
+    text-align: left;
+}
+
+.controlPanel h2 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    color: #66fcf1; /* Neon Teal Header */
+    border-bottom: 1px solid rgba(102, 252, 241, 0.2);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.controlGroup {
+    margin-bottom: 20px;
+}
+
+.controlGroup label {
+    display: block;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #85929E;
+    margin-bottom: 8px;
+}
+
+/* Layout structures */
+.inputRow {
+    display: flex;
+    gap: 10px;
+}
+
+.themeButtons {
+    display: flex;
+    gap: 10px;
+}
+
+/*  Forms & Inputs */
+input {
+    flex: 1;
+    padding: 12px;
+    font-size: 15px;
+    background-color: #0b0c10;
+    border: 1px solid #45f3ff33;
+    color: white;
+    border-radius: 6px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input:focus {
+    border-color: #66fcf1;
+}
+
+/* Button Designs */
+button {
+    padding: 12px 20px;
+    font-size: 14px;
+    background-color: #66fcf1;
+    color: #0b0c10;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    background-color: #45a29e;
+    transform: translateY(-1px);
+}
+
+#toggleStatusBtn {
+    background-color: transparent;
+    border: 1px solid #c5c6c7;
+    color: #c5c6c7;
+    width: 100%;
+}
+
+#toggleStatusBtn:hover {
+    background-color: #c5c6c7;
+    color: #0b0c10;
+}
+
+/* Specific theme-button accents */
+.themeBtn {
+    flex: 1;
+    color: white;
+}
+.btnbBue { background-color: #29b6f6; color: #0b0c10; }
+.btnEmerald { background-color: #2ecc71; color: #0b0c10; }
+.btnPink { background-color: #ff4081; color: white; }
